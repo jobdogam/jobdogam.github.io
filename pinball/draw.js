@@ -212,7 +212,7 @@ function drawEnding(now){const tt=VT-winVT,E=ending;
   frameBox(-50,30,120,28,P.ye);ptext('곧 공개',10,44,13,P.ye,'center','G11');g.restore();g.globalAlpha=1}
  if(tt>E.ctaIn){const e=cardIn(tt-E.ctaIn);g.globalAlpha=e;px(0,0,W,H,'rgba(4,2,12,.93)');g.globalAlpha=1;g.save();g.translate(0,(1-e)*40);
   ptext('다음 핀볼 참가자 모집',W/2,170,11,P.cy,'center','G11');
-  ptext('댓글로 직업 남기면',W/2,222,22,P.wh,'center','G14');ptext('다음 핀볼에 출전!',W/2,256,22,P.ye,'center','G14');
+  ptext('프로필 링크로 신청하면',W/2,222,22,P.wh,'center','G14');ptext('다음 핀볼에 출전!',W/2,256,22,P.ye,'center','G14');
   ptext('#직업도감_핀볼',W/2,300,12,P.pk,'center','G11');
   const sh=balls.slice(0,8);sh.forEach((b,i)=>{const x=W/2-((sh.length-1)*36)/2+i*36,y=380-Math.abs(Math.sin(now*5+i*.7))*18;drawChar({x,y,r:9,c:b.c,look:b.look,spr:b.spr,face:1},b.spr?1.3:1)});
   px(40,420,W-80,2,P.pu);ptext('직업도감',W/2,446,12,P.lg,'center','G11');g.restore()}
