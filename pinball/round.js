@@ -9,7 +9,7 @@ window.PB_ROUNDS=[
  {n:2,date:'20261029',kind:'핀볼이벤트2',deadline:'2026-10-29T22:00:59+09:00',dl:'10월 29일(목) 밤 10시',winner:'f1엔지니어'},
  {n:3,date:'20261109',kind:'핀볼이벤트3',deadline:'2026-11-09T22:00:59+09:00',dl:'11월 9일(월) 밤 10시',winner:'화가',prize:'1등 직업은 쇼츠 + \'○○가 되기까지\' 되는 법 영상까지 만들어요!'},
  {n:4,date:'20261224',kind:'핀볼이벤트4',deadline:'2026-12-24T23:00:59+09:00',dl:'12월 24일(목) 밤 11시',winner:'탁구선수'},
- {n:5,date:'20261230',kind:'핀볼이벤트5',deadline:'2026-12-30T22:00:59+09:00',dl:'12월 30일(수) 밤 10시'}
+ {n:5,date:'20261230',kind:'핀볼이벤트5',deadline:'2026-12-30T22:00:59+09:00',dl:'12월 30일(수) 밤 10시',winner:'펫푸드 테스터'}
 ];
 window.PB_ROUND=window.PB_ROUNDS[window.PB_ROUNDS.length-1];
 window.PB_ROUND.dlMs=Date.parse(window.PB_ROUND.deadline);
